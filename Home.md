@@ -1,4 +1,5 @@
 Welcome to the Grupal_JavaDoc wiki!
 
 
-Intregantes: 
+Intregantes: Julio Luna
+             Cristhian Villamarin
