@@ -1,4 +1,4 @@
-# Comentarios en Java
+# 1. Comentarios en Java
 El lenguaje de Java admite tres tipos de comentarios:
 | Nro. | Comentario | Descripción |
 | ---- | ---------- | ----------- |
